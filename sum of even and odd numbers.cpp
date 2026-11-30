@@ -1,4 +1,4 @@
-//W.C P. to finf the sum of even and odd numbers separately//
+//W.C P. to find the sum of even and odd numbers separately//
 #include<stdio.h>
 int main()
 {
