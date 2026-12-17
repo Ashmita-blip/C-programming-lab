@@ -12,9 +12,9 @@ int main()
 		scanf("%d",&a[i]);
 	}
 	//Bubble Sort
-	for(i=0;i<n-1;i++)
+	for(i=0;i<n;i++)
 	{
-		for(j=0;j<n-i-1;j++)
+		for(j=0;j<n-i;j++)
 		{
 			if(a[j]>a[j+1])
 			{
