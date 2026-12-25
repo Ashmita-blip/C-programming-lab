@@ -1,0 +1,24 @@
+//display 2D array//
+#include<stdio.h>
+int main()
+{
+	int r,c,i,j;
+	printf("enter the number of rows:");
+	scanf("%d",&r);
+	printf("enter the number of coloumns:");
+	scanf("%d",&c);
+	int a[r][c];
+	printf("enter the elements:");
+	for(i=0;i<r;i++)
+		for(j=0;j<c;j++)
+		{
+			scanf("%d",&a[i][j]);
+		}
+	printf("2D Array");
+	for(i=0;i<r;i++)
+		for(j=0;j<c;j++)
+		{
+			printf("\n%d",a[i][j]);
+		}
+	return 0;
+}
